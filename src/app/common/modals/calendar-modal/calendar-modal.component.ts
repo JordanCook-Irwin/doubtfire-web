@@ -189,9 +189,9 @@ export class CalendarModalComponent implements OnInit, AfterViewInit {
   }
 
   /**
-   * Includes task 'Start Dates' in the Webcal.
+   * Saves a toggled webcal option, such as including task start dates or tutorials.
    */
-  toggleIncludeTaskStartDates() {
+  saveWebcalOptions() {
     this.working = true;
     this.webcalService.update(this.webcal).subscribe((webcal) => {
       this.loadWebcal(webcal);

@@ -5,6 +5,7 @@ export class Webcal extends Entity {
   id: number;
   guid: string;
   includeStartDates: boolean;
+  includeTutorials: boolean;
   userId: number;
   reminder: {
     time: number;

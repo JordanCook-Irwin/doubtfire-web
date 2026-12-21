@@ -143,9 +143,18 @@
               <mat-checkbox
                 [disabled]="working"
                 [(ngModel)]="webcal.includeStartDates"
-                (change)="toggleIncludeTaskStartDates()"
+                (change)="saveWebcalOptions()"
               >
                 Include task start dates in web calendar
+              </mat-checkbox>
+              <br />
+
+              <mat-checkbox
+                [disabled]="working"
+                [(ngModel)]="webcal.includeTutorials"
+                (change)="saveWebcalOptions()"
+              >
+                Include tutorial dates
               </mat-checkbox>
             </mat-card-content>
           </mat-card>
